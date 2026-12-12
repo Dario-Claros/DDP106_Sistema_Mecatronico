@@ -1,0 +1,100 @@
+{
+  "alertas": {
+    "-P26Sq_X0rlXEyq1s4Jx": {
+      "accion_configurada": "dispensarPorImportancia",
+      "compartimento_id": 6,
+      "estado": "pastilla_ignorada",
+      "hora_programada": "07:00",
+      "medicamento": "",
+      "minutos_transcurridos": 954,
+      "pastilla_regresa_automaticamente": false,
+      "requiere_intervencion": true,
+      "timestamp": "2026-09-21T22:54"
+    }
+  },
+  "config": {
+    "fcm_token_cuidador": {
+      "actualizado": "2026-09-23",
+      "token": "dKCdZtrlSAywk8gz0CNtpo:APA91bFg3XIjYFjSeRs2fm-VFGu8iJtbNawD7-SqsY4M9ORldKreF923reXOrtQsoE40XTFASqcnBHFsRqMf6rkSTv2XrDUB5KrEP20Ohr8pzOSso9Pd8TY"
+    }
+  },
+  "pastillero": {
+    "compartimento_1": {
+      "compartimento_id": 1,
+      "fecha_registro": "2026-09-21",
+      "hay_condicion": false,
+      "hora": 6,
+      "intentos": 0,
+      "liberar_por_emergencia": false,
+      "medicamento": "Ibuprofeno",
+      "minutos": 30,
+      "msg_condicion": ""
+    },
+    "compartimento_2": {
+      "compartimento_id": 2,
+      "fecha_registro": "2026-09-21",
+      "hay_condicion": false,
+      "hora": 13,
+      "intentos": 0,
+      "liberar_por_emergencia": false,
+      "medicamento": "Metformina 250mg",
+      "minutos": 30,
+      "msg_condicion": ""
+    },
+    "compartimento_3": {
+      "compartimento_id": 3,
+      "fecha_registro": "2026-09-21",
+      "hay_condicion": true,
+      "hora": 20,
+      "intentos": 2,
+      "liberar_por_emergencia": true,
+      "medicamento": "Losartan 50mg",
+      "minutos": 0,
+      "msg_condicion": "¿Ya cenaste?"
+    },
+    "compartimento_4": {
+      "compartimento_id": 4,
+      "fecha_registro": "2026-09-21",
+      "hay_condicion": true,
+      "hora": 13,
+      "intentos": 3,
+      "liberar_por_emergencia": true,
+      "medicamento": "Vitamina D3",
+      "minutos": 0,
+      "msg_condicion": "¿Ya estas por almorzar?"
+    },
+    "compartimento_5": {
+      "compartimento_id": 5,
+      "fecha_registro": "2026-09-21",
+      "hay_condicion": false,
+      "hora": 9,
+      "intentos": 0,
+      "liberar_por_emergencia": false,
+      "medicamento": "Aspirina 100mg",
+      "minutos": 15,
+      "msg_condicion": ""
+    },
+    "compartimento_6": {
+      "compartimento_id": 6,
+      "fecha_registro": "2026-09-21",
+      "hay_condicion": true,
+      "hora": 7,
+      "intentos": 2,
+      "liberar_por_emergencia": false,
+      "medicamento": "Ranitidina",
+      "minutos": 0,
+      "msg_condicion": "¿Ya tomaste tu Ensure?"
+    },
+    "compartimento_7": {
+      "compartimento_id": 7,
+      "fecha_registro": "2026-09-21",
+      "hay_condicion": true,
+      "hora": 13,
+      "intentos": 2,
+      "liberar_por_emergencia": true,
+      "medicamento": "peptobismol",
+      "minutos": 0,
+      "msg_condicion": "¿Ya almorzaste?"
+    }
+  }
+}
